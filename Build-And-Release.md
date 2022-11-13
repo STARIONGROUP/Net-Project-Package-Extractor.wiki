@@ -53,5 +53,5 @@ dotnet pack --include-source -c Release Net-Project-Package-Extractor.sln
 In case you want to push the new nugets to https://nuget.org use the following command. You will require an API Key. This needs to be repeated for each nuget that needs to be published.
 
 ```
-dotnet nuget push Net-Project-Package-Extractor/nupkg/vcdg.MAJOR.MINOR.PATCH.nupkg -s https://api.nuget.org/v3/index.json -k "your-api-key"
+dotnet nuget push Net-Project-Package-Extractor/nupkg/nppe.MAJOR.MINOR.PATCH.nupkg -s https://api.nuget.org/v3/index.json -k "your-api-key"
 ```
