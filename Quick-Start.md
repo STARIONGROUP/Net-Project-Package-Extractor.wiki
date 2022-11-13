@@ -11,7 +11,7 @@ dotnet tool install --global nppe
 Run the `nppe` tool and generate the report
 
 ```
-nppe -rf --root-directory . --output-report srf-report.xlsx
+nppe --root-directory . --output-report srf-report.xlsx
 ```
 ## Inspect
 
